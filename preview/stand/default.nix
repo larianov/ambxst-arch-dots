@@ -13,5 +13,6 @@ let
   version = "1.4.2";
 in {
   ambxst = import ./pkgs { inherit pkgs lib self axctl version; system = "x86_64-linux"; };
-  inherit (pkgs) niri xwayland-satellite grim wayland-utils foot cage weston mesa;
+  inherit (pkgs) niri xwayland-satellite grim wayland-utils foot cage weston mesa kitty nautilus adw-gtk3 inter jetbrains-mono ibm-plex papirus-icon-theme bibata-cursors;
+  iosevka = pkgs.iosevka-bin;
 }

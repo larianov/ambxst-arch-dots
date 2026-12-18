@@ -1,0 +1,10 @@
+{
+    "theme": "default",
+    "position": "top",
+    "hoverRegionHeight": 8,
+    "hoverToReveal": true,
+    "keepHidden": false,
+    "noMediaDisplay": "custom",
+    "customText": "",
+    "disableHoverExpansion": true
+}

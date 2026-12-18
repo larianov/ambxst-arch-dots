@@ -1,0 +1,14 @@
+prefer-no-csd
+hotkey-overlay { skip-at-startup; }
+screenshot-path "~/Pictures/Screenshots/%Y-%m-%d_%H-%M-%S.png"
+
+layout {
+    struts { left 6; right 6; top 0; bottom 6; }
+    shadow { on; softness 24; spread 2; offset x=0 y=6; color "#00000066"; }
+    default-column-width { proportion 0.5; }
+}
+blur { passes 3; offset 3.0; noise 0.03; saturation 1.4; }
+window-rule {
+    match app-id="^(kitty|foot)$"
+    background-effect { blur true; }
+}
