@@ -1,0 +1,12 @@
+export MESA=/nix/store/xq7vx5p6n47gg3w1xl40933ki5pg0jzp-mesa-26.3.2
+export __EGL_VENDOR_LIBRARY_FILENAMES=$(ls /nix/store/xq7vx5p6n47gg3w1xl40933ki5pg0jzp-mesa-26.3.2/share/glvnd/egl_vendor.d/*.json | head -1)
+export LIBGL_DRIVERS_PATH=/nix/store/xq7vx5p6n47gg3w1xl40933ki5pg0jzp-mesa-26.3.2/lib/dri
+export GBM_BACKENDS_PATH=/nix/store/xq7vx5p6n47gg3w1xl40933ki5pg0jzp-mesa-26.3.2/lib/gbm
+export LIBGL_ALWAYS_SOFTWARE=1
+export GALLIUM_DRIVER=llvmpipe
+export XDG_RUNTIME_DIR=/tmp/claude-0/s/458711524809/scratchpad/xdg
+export NIRI=/nix/store/14r84zq1acng909mx5rymwarxhs1n6xm-niri-26.04/bin/niri
+export WESTON=/nix/store/blrr72f91jyd18sjlnyq6nd3n4j4p2ff-weston-16.0.0/bin/weston
+export GRIM=/nix/store/m1xbzv7x2n17sdycmplvyf66gxwpm0nv-grim-1.5.0/bin/grim
+export AMBXST=/nix/store/k968bgz307pi4b9c3qnskffld3gq9kmg-Ambxst-1.4.2/bin/ambxst
+export FOOT=/nix/store/pbi0k343gh6nyvmvq7w11v0jval9m8fw-foot-1.28.0/bin/foot
