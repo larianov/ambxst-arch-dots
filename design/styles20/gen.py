@@ -158,6 +158,30 @@ def bar(s):
         return (f'<div style="position: absolute; left: 0; bottom: 0; right: 0; height: {bh}px; box-sizing: border-box; {panel_bg(s)}; border-top: 2px solid {s["bevel_hi"]}; '
                 f'display: flex; justify-content: space-between; align-items: center; padding: 0 4px; {font}">'
                 f'<div style="display: flex; gap: 6px">{start}{tasks}</div>{right}</div>')
+
+    if v == "fullbottom":
+        left = f'<div style="display: flex; align-items: center; gap: 14px">{workspaces(s)}{title}</div>'
+        right = f'<div style="display: flex; align-items: center; gap: 14px">{tray(s)}<div style="color: {s["bar_fg"]}; font-weight: 600">{s.get("clock_text", "14:32")}</div></div>'
+        return (f'<div style="position: absolute; left: 0; bottom: 0; right: 0; height: {bh}px; box-sizing: border-box; {panel_bg(s)}; border-top: {s.get("panel_bw", 0)}px solid {s["panel_border"]}; '
+                f'display: flex; justify-content: space-between; align-items: center; padding: 0 14px; {font}">{left}{right}</div>')
+    if v == "bottomfloat":
+        m = s.get("bar_margin", 10)
+        inner = (f'{workspaces(s)}<span style="width: 1px; height: 18px; background: {s["panel_border"]}"></span>{clock(s)}'
+                 f'<span style="color: {s["bar_muted"]}">Пт 18 дек</span><span style="width: 1px; height: 18px; background: {s["panel_border"]}"></span>{tray(s, 10, 14)}')
+        bw_ = 560
+        return (f'<div style="position: absolute; left: {(W - bw_) // 2}px; bottom: {m}px; width: {bw_}px; height: {bh}px; box-sizing: border-box; {panel_bg(s)}; {panel_border(s)}; border-radius: {pr}px; box-shadow: {sh}; '
+                f'display: flex; justify-content: center; align-items: center; gap: 14px; {font}; color: {s["bar_fg"]}">{inner}</div>')
+    if v == "notchdock":
+        return bar(dict(s, bar="notch")) + dock(s)
+    if v == "frame":
+        ft = s.get("frame_t", 8)
+        fr = s.get("frame_r", 18)
+        frame = (f'<div style="position: absolute; left: {ft}px; top: {bh}px; right: {ft}px; bottom: {ft}px; border-radius: {fr}px; box-shadow: 0 0 0 60px {s["bar_bg"]}"></div>')
+        left = f'<div style="display: flex; align-items: center; gap: 14px">{workspaces(s)}{title}</div>'
+        right = f'<div style="display: flex; align-items: center; gap: 14px">{tray(s)}<div style="color: {s["bar_muted"]}; font-size: 13px">Пт 18 дек</div></div>'
+        top = (f'<div style="position: absolute; left: 0; top: 0; right: 0; height: {bh}px; box-sizing: border-box; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: 0 16px; {font}; color: {s["bar_fg"]}">'
+               f'<div style="justify-self: start">{left}</div>{clock(s)}<div style="justify-self: end">{right}</div></div>')
+        return frame + top
     raise ValueError(v)
 
 
@@ -192,8 +216,17 @@ def insets(s):
         l = m + s.get("bar_w", 48) + g
     if v == "mac":
         b = 70 + g
-    if v == "bottom":
+    if v == "bottom" or v == "fullbottom":
         b = bh + g
+    if v == "bottomfloat":
+        b = s.get("bar_margin", 10) + bh + g
+    if v == "notchdock":
+        t = bh + g
+        b = 70 + g
+    if v == "frame":
+        t = bh + g
+        l = s.get("frame_t", 8) + g
+        b = s.get("frame_t", 8) + g
     return t, l, b
 
 
@@ -312,8 +345,10 @@ def board(s, idx):
             window(s, x2, t, w2, h, files(s, w2), False) +
             window(s, x3, t, 420, h, peek(s), False))
     notif_top = t + 10
-    if s["bar"] == "notch":
+    if s["bar"] in ("notch", "notchdock"):
         notif_top = 12
+    if s["bar"] in ("bottom", "fullbottom", "bottomfloat"):
+        notif_top = 16
     fonts = s["fonts"]
     font_link = f'<link href="https://fonts.googleapis.com/css2?{"&amp;".join("family=" + f for f in fonts)}&amp;display=swap" rel="stylesheet">'
     html = f'''<!doctype html>
@@ -334,8 +369,7 @@ a{{color:{s["accent"]}}}a:hover{{color:{s["accent2"]}}}
 </style>
 </helmet>
 <div style="width: {W}px; height: {H}px; position: relative; overflow: hidden; font-family: {s["ui_font"]}; color: {s["win_fg"]}">
-<div style="position: absolute; inset: 0; {s["wall"]}"></div>
-{s.get("wall_extra", "")}
+<img src="/_blob/c75ceb1541145c3b22eec34d11604a5e" alt="" style="position: absolute; left: 0; top: 0; width: {W}px; height: {H}px; object-fit: cover">
 {wins}
 {bar(s)}
 {notification(s, notif_top)}
@@ -358,7 +392,7 @@ def main():
     row_gap = 120
     note_h = 230
     boards, order, notes = {}, [], {}
-    notes["title"] = {"x": 0, "y": -300, "text": "Ambxst на niri — 20 стилей", "kind": "title1", "maxW": cols * W + (cols - 1) * 80}
+    notes["title"] = {"x": 0, "y": -300, "text": "Ambxst на niri — 20 форм, одна палитра matugen", "kind": "title1", "maxW": cols * W + (cols - 1) * 80}
     for i, s in enumerate(STYLES, 1):
         fn = "Main.dc.html" if i == 1 else f"S{i:02d}-{s['id']}.dc.html"
         with open(os.path.join(PROJ, fn), "w") as f:
