@@ -34,3 +34,10 @@
 - Тени: включены у 5 (JaKooLit, Exo, Nyxuri, rumda, linkfrg), явно выключены у 2.
 - Блюр: включён у 5 (Panacea, JaKooLit, Exo, dux, Nyxuri), явно выключен у 3 (flickowoa, rumda, Unit-3).
 - Waybar: top, radius 0 (AmadeusWM, Unit-3).
+
+---
+# Расширенный проход (v2)
+Поиск: 18 запросов (темы niri, hyprland-dotfiles, hyprland-rice, quickshell, unixporn и др.) × 4 диапазона звёзд (300+, 50–299, 10–49, 2–9).
+Найдено 4069 уникальных репозиториев, обновлённых после 2025-06: 3240 (133 / 342 / 654 / 2111 по диапазонам). Все склонированы.
+Доты (есть конфиг WM или бара): 1827. Конфиг Hyprland с параметрами: 509, niri: 244, waybar: 430.
+Полная статистика: `research/stats.txt`, скрипты: `research/`.
