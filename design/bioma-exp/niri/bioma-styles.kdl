@@ -1,0 +1,7 @@
+// Переключение стилей Bioma. Подключается из config.kdl: include "bioma-styles.kdl"
+binds {
+    Mod+Shift+T { spawn "bioma-style" "next"; }
+    Mod+Shift+Ctrl+T { spawn "bioma-style" "prev"; }
+    Mod+Alt+T { spawn "bioma-style" "menu"; }
+    Mod+Alt+W hotkey-overlay-title="Раскладка виджетов" { spawn "bioma-style" "layout" "menu"; }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Панель приборов",
+  "organisms": [
+    {
+      "type": "clock",
+      "x": 0,
+      "y": 0,
+      "monitor": "primary",
+      "id": "clock-0-0",
+      "size": "compact"
+    },
+    {
+      "type": "vitals",
+      "x": 0.5,
+      "y": 0,
+      "monitor": "primary",
+      "id": "vitals-50-0",
+      "size": "compact"
+    },
+    {
+      "type": "plankton",
+      "x": 1,
+      "y": 0,
+      "monitor": "primary",
+      "id": "plankton-100-0",
+      "size": "compact"
+    },
+    {
+      "type": "calendar",
+      "x": 0,
+      "y": 1,
+      "monitor": "primary",
+      "id": "calendar-0-100",
+      "size": "compact"
+    },
+    {
+      "type": "cytoplasm",
+      "x": 0.5,
+      "y": 1,
+      "monitor": "primary",
+      "id": "cytoplasm-50-100",
+      "size": "compact"
+    },
+    {
+      "type": "rings",
+      "x": 1,
+      "y": 1,
+      "monitor": "primary",
+      "id": "rings-100-100",
+      "size": "compact"
+    }
+  ]
+}

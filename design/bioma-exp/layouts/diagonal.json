@@ -1,0 +1,19 @@
+{
+  "name": "Диагональ",
+  "organisms": [
+    {
+      "type": "clock",
+      "x": 0,
+      "y": 0,
+      "monitor": "primary",
+      "id": "clock-0-0"
+    },
+    {
+      "type": "adipose",
+      "x": 1,
+      "y": 1,
+      "monitor": "primary",
+      "id": "adipose-100-100"
+    }
+  ]
+}

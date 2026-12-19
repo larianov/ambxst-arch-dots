@@ -1,0 +1,153 @@
+#!/usr/bin/env python3
+"""Переключает стиль Bioma на лету.
+
+    bioma-style list          стили, текущий отмечен *
+    bioma-style <имя|номер>   применить стиль (monstera, 3, 03-path)
+    bioma-style next|prev     следующий / предыдущий
+    bioma-style menu          выбрать в fuzzel
+    bioma-style layout              раскладки виджетов, текущая отмечена *
+    bioma-style layout <имя>        закрепить раскладку для всех стилей
+    bioma-style layout style        вернуть раскладку, которую задаёт сам стиль
+    bioma-style layout menu         выбрать раскладку в fuzzel
+
+Стиль — JSON в ~/.config/bioma/styles/: обои + кусок настроек Bioma.
+Скрипт вписывает _common.json и стиль в ~/.config/bioma/override.json
+(объекты сливаются по ключам, списки заменяются, как в самой Bioma)
+и пишет ~/.config/bioma/wallpaper.json. Bioma следит за обоими файлами
+и применяет изменения без перезапуска. Остальные настройки пользователя
+в override.json не трогаются.
+"""
+import json
+import os
+import subprocess
+import sys
+
+CFG = os.environ.get("XDG_CONFIG_HOME") or os.path.expanduser("~/.config")
+BIOMA = os.path.join(CFG, "bioma")
+STYLES = os.path.join(BIOMA, "styles")
+WALLS = os.path.expanduser(os.environ.get("BIOMA_STYLE_WALLPAPERS", "~/Pictures/Wallpapers/bioma-styles"))
+STATE = os.path.join(BIOMA, "style-current")
+LAYOUTS = os.path.join(BIOMA, "layouts")
+LAYOUT_STATE = os.path.join(BIOMA, "layout-current")
+
+
+def load(path):
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def write(path, data):
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+    os.replace(tmp, path)  # одна атомарная запись: Bioma не увидит полфайла
+
+
+def merge(base, extra):
+    for k, v in extra.items():
+        if k.startswith("$"):
+            continue
+        if isinstance(v, dict) and isinstance(base.get(k), dict):
+            merge(base[k], v)
+        else:
+            base[k] = v
+    return base
+
+
+def styles():
+    return sorted(f[:-5] for f in os.listdir(STYLES) if f.endswith(".json") and not f.startswith("_"))
+
+
+def read_state(path):
+    try:
+        return open(path).read().strip()
+    except OSError:
+        return ""
+
+
+def current():
+    return read_state(STATE)
+
+
+def layouts():
+    if not os.path.isdir(LAYOUTS):
+        return []
+    return sorted(f[:-5] for f in os.listdir(LAYOUTS) if f.endswith(".json"))
+
+
+def resolve(arg):
+    names = styles()
+    if arg in ("next", "prev"):
+        i = names.index(current()) if current() in names else -1
+        return names[(i + (1 if arg == "next" else -1)) % len(names)]
+    for n in names:
+        if arg in (n, n.split("-", 1)[-1]) or (arg.isdigit() and n.startswith(f"{int(arg):02d}-")):
+            return n
+    sys.exit(f"bioma-style: нет стиля «{arg}». Список: bioma-style list")
+
+
+def apply(name):
+    style = load(os.path.join(STYLES, name + ".json"))
+    override_path = os.path.join(BIOMA, "override.json")
+    override = load(override_path) if os.path.exists(override_path) else {}
+    common = os.path.join(STYLES, "_common.json")
+    if os.path.exists(common):
+        merge(override, load(common))
+    merge(override, style.get("bioma", {}))
+    pinned = read_state(LAYOUT_STATE)
+    if pinned in layouts():  # закреплённая раскладка важнее раскладки стиля
+        override["organisms"] = load(os.path.join(LAYOUTS, pinned + ".json"))["organisms"]
+    write(override_path, override)
+    if style.get("wallpaper"):
+        write(os.path.join(BIOMA, "wallpaper.json"), {"path": os.path.join(WALLS, style["wallpaper"])})
+    with open(STATE, "w") as f:
+        f.write(name)
+    print(f"{name}: {style.get('name', name)}")
+
+
+def menu():
+    names = styles()
+    rows = "\n".join(f"{n}  {load(os.path.join(STYLES, n + '.json')).get('name', '')}" for n in names)
+    out = subprocess.run(["fuzzel", "--dmenu", "--prompt", "стиль: "], input=rows, text=True, capture_output=True)
+    if out.returncode == 0 and out.stdout.strip():
+        apply(out.stdout.split()[0])
+
+
+def layout(arg):
+    names = layouts()
+    if arg == "list":
+        pinned = read_state(LAYOUT_STATE)
+        print(("* " if pinned not in names else "  ") + "style  раскладка из стиля")
+        for n in names:
+            print(("* " if n == pinned else "  ") + n + "  " + load(os.path.join(LAYOUTS, n + ".json")).get("name", ""))
+        return
+    if arg == "menu":
+        rows = "style  раскладка из стиля\n" + "\n".join(f"{n}  {load(os.path.join(LAYOUTS, n + '.json')).get('name', '')}" for n in names)
+        out = subprocess.run(["fuzzel", "--dmenu", "--prompt", "раскладка: "], input=rows, text=True, capture_output=True)
+        if out.returncode != 0 or not out.stdout.strip():
+            return
+        arg = out.stdout.split()[0]
+    if arg != "style" and arg not in names:
+        sys.exit(f"bioma-style: нет раскладки «{arg}». Список: bioma-style layout")
+    with open(LAYOUT_STATE, "w") as f:
+        f.write("" if arg == "style" else arg)
+    if current():
+        apply(current())  # переприменить текущий стиль с новой раскладкой
+    print(f"раскладка: {arg}")
+
+
+def main():
+    arg = sys.argv[1] if len(sys.argv) > 1 else "list"
+    if arg == "list":
+        for n in styles():
+            print(("* " if n == current() else "  ") + n + "  " + load(os.path.join(STYLES, n + ".json")).get("name", ""))
+    elif arg == "menu":
+        menu()
+    elif arg == "layout":
+        layout(sys.argv[2] if len(sys.argv) > 2 else "list")
+    else:
+        apply(resolve(arg))
+
+
+if __name__ == "__main__":
+    main()
