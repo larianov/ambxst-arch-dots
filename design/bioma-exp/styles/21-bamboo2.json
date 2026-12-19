@@ -1,0 +1,54 @@
+{
+  "name": "Ночной бамбук",
+  "wallpaper": "bamboo2.jpg",
+  "bioma": {
+    "theme": {
+      "source": "matugen",
+      "matugen": {
+        "variant": "dark",
+        "scheme": "scheme-content",
+        "source_color_index": 0
+      }
+    },
+    "fonts": {
+      "expressive": "Sofia Sans Condensed",
+      "technical": "JetBrains Mono",
+      "mono": "JetBrains Mono"
+    },
+    "appearance": {
+      "edge": 12,
+      "radius": 0,
+      "gap": 12,
+      "inner_light": false,
+      "mycelium": false
+    },
+    "cell": {
+      "opacity": 0.88,
+      "blur": true,
+      "blurStrength": 3
+    },
+    "organisms": [
+      {
+        "type": "clock",
+        "col": 0,
+        "row": 0,
+        "monitor": "primary",
+        "id": "clock-0-0"
+      },
+      {
+        "type": "vitals",
+        "col": 2,
+        "row": 0,
+        "monitor": "primary",
+        "id": "vitals-2-0"
+      },
+      {
+        "type": "plankton",
+        "col": 4,
+        "row": 0,
+        "monitor": "primary",
+        "id": "plankton-4-0"
+      }
+    ]
+  }
+}

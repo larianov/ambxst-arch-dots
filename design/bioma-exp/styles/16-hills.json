@@ -1,0 +1,47 @@
+{
+  "name": "Холмы",
+  "wallpaper": "hills.jpg",
+  "bioma": {
+    "theme": {
+      "source": "matugen",
+      "matugen": {
+        "variant": "dark",
+        "scheme": "scheme-tonal-spot",
+        "source_color_index": 0
+      }
+    },
+    "fonts": {
+      "expressive": "Commissioner",
+      "technical": "Jost",
+      "mono": "JetBrains Mono"
+    },
+    "appearance": {
+      "edge": 12,
+      "radius": 100,
+      "gap": 32,
+      "inner_light": false,
+      "mycelium": false
+    },
+    "cell": {
+      "opacity": 0.6,
+      "blur": true,
+      "blurStrength": 8
+    },
+    "organisms": [
+      {
+        "type": "clock",
+        "col": 0,
+        "row": 0,
+        "monitor": "primary",
+        "id": "clock-0-0"
+      },
+      {
+        "type": "calendar",
+        "col": 0,
+        "row": 1,
+        "monitor": "primary",
+        "id": "calendar-0-1"
+      }
+    ]
+  }
+}

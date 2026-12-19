@@ -1,0 +1,40 @@
+{
+  "name": "Зелёная дымка",
+  "wallpaper": "greenmist.jpg",
+  "bioma": {
+    "theme": {
+      "source": "matugen",
+      "matugen": {
+        "variant": "light",
+        "scheme": "scheme-tonal-spot",
+        "source_color_index": 0
+      }
+    },
+    "fonts": {
+      "expressive": "Spectral",
+      "technical": "Commissioner",
+      "mono": "JetBrains Mono"
+    },
+    "appearance": {
+      "edge": 12,
+      "radius": 70,
+      "gap": 28,
+      "inner_light": false,
+      "mycelium": false
+    },
+    "cell": {
+      "opacity": 0.7,
+      "blur": true,
+      "blurStrength": 6
+    },
+    "organisms": [
+      {
+        "type": "clock",
+        "col": 2,
+        "row": 1,
+        "monitor": "primary",
+        "id": "clock-2-1"
+      }
+    ]
+  }
+}
