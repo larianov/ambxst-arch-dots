@@ -1,0 +1,76 @@
+{
+  "setup": {
+    "done": true,
+    "pending": false
+  },
+  "news": {
+    "seen": "1.0.0-beta.103"
+  },
+  "fonts": {
+    "expressive": "Golos Text",
+    "technical": "Exo 2",
+    "mono": "JetBrains Mono"
+  },
+  "organisms": [
+    {
+      "type": "clock",
+      "col": 0,
+      "row": 0,
+      "monitor": "primary"
+    },
+    {
+      "type": "vitals",
+      "col": 2,
+      "row": 0,
+      "layout": "row",
+      "monitor": "primary"
+    },
+    {
+      "type": "calendar",
+      "col": 0,
+      "row": 1,
+      "monitor": "primary"
+    },
+    {
+      "type": "cytoplasm",
+      "col": 2,
+      "row": 1,
+      "monitor": "primary"
+    },
+    {
+      "type": "rings",
+      "col": 4,
+      "row": 0,
+      "monitor": "primary"
+    }
+  ],
+  "theme": {
+    "source": "matugen",
+    "matugen": {
+      "variant": "dark",
+      "scheme": "scheme-tonal-spot",
+      "source_color_index": 2
+    },
+    "pairs": {
+      "/tmp/claude-0/s/458711524809/scratchpad/stand/home/Pictures/Wallpapers/path.jpg": {
+        "source": "matugen",
+        "scheme": "scheme-tonal-spot"
+      },
+      "/tmp/claude-0/s/458711524809/scratchpad/stand/home/Pictures/Wallpapers/swamp.jpg": {
+        "source": "matugen",
+        "scheme": "scheme-tonal-spot"
+      },
+      "/tmp/claude-0/s/458711524809/scratchpad/stand/home/Pictures/Wallpapers/leaves.jpg": {
+        "source": "matugen",
+        "scheme": "scheme-tonal-spot"
+      },
+      "/tmp/claude-0/s/458711524809/scratchpad/stand/home/Pictures/Wallpapers/dragon.jpg": {
+        "source": "matugen",
+        "scheme": "scheme-tonal-spot"
+      }
+    }
+  },
+  "lock": {
+    "idle_minutes": 0
+  }
+}

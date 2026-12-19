@@ -1,0 +1,8 @@
+prefer-no-csd
+hotkey-overlay { skip-at-startup; }
+screenshot-path "~/Pictures/Screenshots/%Y-%m-%d_%H-%M-%S.png"
+
+layout {
+    struts { left 0; right 4; top 4; bottom 4; }
+    default-column-width { proportion 0.5; }
+}

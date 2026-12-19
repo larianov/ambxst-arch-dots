@@ -1,0 +1,47 @@
+{
+  "name": "Зеркало",
+  "wallpaper": "mirror.jpg",
+  "bioma": {
+    "theme": {
+      "source": "matugen",
+      "matugen": {
+        "variant": "dark",
+        "scheme": "scheme-vibrant",
+        "source_color_index": 0
+      }
+    },
+    "fonts": {
+      "expressive": "Manrope",
+      "technical": "Unbounded",
+      "mono": "JetBrains Mono"
+    },
+    "appearance": {
+      "edge": 12,
+      "radius": 100,
+      "gap": 32,
+      "inner_light": false,
+      "mycelium": false
+    },
+    "cell": {
+      "opacity": 0.45,
+      "blur": true,
+      "blurStrength": 10
+    },
+    "organisms": [
+      {
+        "type": "clock",
+        "col": 0,
+        "row": 0,
+        "monitor": "primary",
+        "id": "clock-0-0"
+      },
+      {
+        "type": "plankton",
+        "col": 0,
+        "row": 1,
+        "monitor": "primary",
+        "id": "plankton-0-1"
+      }
+    ]
+  }
+}

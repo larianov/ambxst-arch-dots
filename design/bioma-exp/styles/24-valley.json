@@ -1,0 +1,47 @@
+{
+  "name": "Долина",
+  "wallpaper": "valley.jpg",
+  "bioma": {
+    "theme": {
+      "source": "matugen",
+      "matugen": {
+        "variant": "dark",
+        "scheme": "scheme-neutral",
+        "source_color_index": 0
+      }
+    },
+    "fonts": {
+      "expressive": "IBM Plex Serif",
+      "technical": "IBM Plex Mono",
+      "mono": "JetBrains Mono"
+    },
+    "appearance": {
+      "edge": 12,
+      "radius": 30,
+      "gap": 20,
+      "inner_light": false,
+      "mycelium": false
+    },
+    "cell": {
+      "opacity": 0.75,
+      "blur": true,
+      "blurStrength": 5
+    },
+    "organisms": [
+      {
+        "type": "clock",
+        "col": 4,
+        "row": 0,
+        "monitor": "primary",
+        "id": "clock-4-0"
+      },
+      {
+        "type": "cytoplasm",
+        "col": 4,
+        "row": 1,
+        "monitor": "primary",
+        "id": "cytoplasm-4-1"
+      }
+    ]
+  }
+}

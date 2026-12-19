@@ -1,0 +1,28 @@
+dots total 1827
+HYPR rounding n 484 median 8.0 [('0', 62, 13), ('1-5', 51, 11), ('6-9', 39, 8), ('10-12', 139, 29), ('13-16', 40, 8), ('17-24', 33, 7), ('25+', 26, 5)]
+HYPR gaps_in n 365 median 5.0 [('0', 8, 2), ('1-3', 97, 27), ('4-6', 207, 57), ('7-10', 43, 12), ('11-16', 5, 1), ('17-24', 0, 0), ('25+', 1, 0)]
+HYPR gaps_out n 365 median 10.0 [('0', 16, 4), ('1-3', 34, 9), ('4-6', 74, 20), ('7-10', 125, 34), ('11-16', 52, 14), ('17-24', 55, 15), ('25+', 9, 2)]
+HYPR border n 420 median 2.0 [(2, 191), (0, 71), (1, 70), (3, 53), (4, 23), (8, 4)]
+HYPR blur {'on': 299, 'off': 43}
+HYPR shadow {'on': 226, 'off': 73}
+HYPR inactive<1 137 / 260
+HYPR layout [('dwindle', 297), (None, 188), ('master', 17), ('scrolling', 3)]
+HYPR gradient border 154 / 509  anim off 42
+NIRI radius n 166 of 244 median 11.0 [('0', 15, 9), ('1-5', 18, 11), ('6-9', 31, 19), ('10-12', 51, 31), ('13-16', 24, 14), ('17-24', 23, 14), ('25+', 4, 2)]
+NIRI gaps n 153 median 10.0 [('0', 11, 7), ('1-3', 10, 7), ('4-6', 28, 18), ('7-10', 42, 27), ('11-16', 54, 35), ('17-24', 3, 2), ('25+', 5, 3)]
+NIRI ring Counter({'on': 134, 'off': 110}) ring_w [(None, 41), ('2', 28), ('4', 26), ('1', 13), ('3', 11)]
+NIRI border Counter({'off': 151, 'on': 54, None: 39}) bw [('2', 24), ('1', 11), ('4', 7), ('3', 5), (None, 2)]
+NIRI shadow 53 / 244
+NIRI blur 79 / 244
+NIRI struts 94 / 244
+NIRI prefer_no_csd 187 / 244
+NIRI grad 44 / 244
+NIRI tab_ind 67 / 244
+NIRI opacity 84 / 244
+NIRI anim_off 8 / 244
+NIRI center [(None, 129), ('never', 109), ('always', 6)] colw [('0.5', 113), (None, 105), ('1.0', 7), ('0.500000', 3), ('0.8', 3)]
+WAYBAR pos [('top', 380), ('bottom', 38), ('left', 8), ('height', 3), ('right', 1)] n 430
+WAYBAR height median 32.0 [('<=24', 59, 20), ('25-30', 81, 27), ('31-36', 77, 25), ('37-46', 62, 21), ('47+', 21, 7)]
+WAYBAR margin(floating) 144 / 430  transparent bg 177
+WAYBAR module radius median-of-medians 10.0 [('0', 18, 5), ('1-5', 53, 16), ('6-9', 81, 24), ('10-12', 89, 27), ('13-16', 44, 13), ('17-24', 20, 6), ('25+', 21, 6)]
+TREE [('kitty', 1011), ('waybar', 986), ('hyprlock', 909), ('fastfetch', 836), ('quickshell', 757), ('rofi', 679), ('starship', 602), ('catppuccin', 580), ('hyprpaper', 472), ('btop', 440), ('nwg-look', 430), ('cava', 412), ('qt5ct', 367), ('gruvbox', 366), ('swaync', 362), ('wlogout', 358), ('nord', 353), ('yazi', 318), ('matugen', 314), ('tokyonight', 313), ('alacritty', 291), ('nix', 270), ('dunst', 252), ('dracula', 252), ('wofi', 252), ('ghostty', 249), ('everforest', 238), ('mako', 230), ('foot', 208), ('pywal', 185), ('spicetify', 179), ('thunar', 179), ('rosepine', 170), ('fuzzel', 156), ('neofetch', 153), ('swaylock', 151), ('noctalia', 145), ('wezterm', 140), ('kanagawa', 138), ('eww', 113), ('nautilus', 92), ('wallust', 83), ('swww', 82), ('ags', 63), ('vicinae', 61), ('walker', 57), ('caelestia', 51), ('dms', 47), ('end4', 36), ('hyprpanel', 35), ('tofi', 31), ('anyrun', 18), ('swaybg', 16), ('gtklock', 13), ('ambxst', 13), ('ironbar', 11), ('fnott', 9)]

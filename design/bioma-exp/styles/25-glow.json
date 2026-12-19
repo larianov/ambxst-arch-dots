@@ -1,0 +1,50 @@
+{
+  "name": "Нефритовый туман",
+  "wallpaper": "glow.jpg",
+  "bioma": {
+    "theme": {
+      "source": "manual",
+      "palette": "jade"
+    },
+    "fonts": {
+      "expressive": "Geologica",
+      "technical": "Tektur",
+      "mono": "JetBrains Mono"
+    },
+    "appearance": {
+      "edge": 12,
+      "radius": 30,
+      "gap": 16,
+      "inner_light": true,
+      "mycelium": true
+    },
+    "cell": {
+      "opacity": 0.6,
+      "blur": true,
+      "blurStrength": 8
+    },
+    "organisms": [
+      {
+        "type": "clock",
+        "col": 0,
+        "row": 0,
+        "monitor": "primary",
+        "id": "clock-0-0"
+      },
+      {
+        "type": "plankton",
+        "col": 0,
+        "row": 1,
+        "monitor": "primary",
+        "id": "plankton-0-1"
+      },
+      {
+        "type": "adipose",
+        "col": 0,
+        "row": 2,
+        "monitor": "primary",
+        "id": "adipose-0-2"
+      }
+    ]
+  }
+}

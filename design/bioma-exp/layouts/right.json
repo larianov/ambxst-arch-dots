@@ -1,0 +1,21 @@
+{
+  "name": "Колонка справа",
+  "organisms": [
+    {
+      "type": "clock",
+      "x": 1,
+      "y": 0,
+      "monitor": "primary",
+      "id": "clock-100-0",
+      "size": "compact"
+    },
+    {
+      "type": "calendar",
+      "x": 1,
+      "y": 1,
+      "monitor": "primary",
+      "id": "calendar-100-100",
+      "size": "compact"
+    }
+  ]
+}

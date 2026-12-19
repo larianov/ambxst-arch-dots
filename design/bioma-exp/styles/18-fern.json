@@ -1,0 +1,81 @@
+{
+  "name": "Папоротник",
+  "wallpaper": "fern.jpg",
+  "bioma": {
+    "theme": {
+      "source": "matugen",
+      "matugen": {
+        "variant": "dark",
+        "scheme": "scheme-tonal-spot",
+        "source_color_index": 0
+      }
+    },
+    "fonts": {
+      "expressive": "Rubik",
+      "technical": "Martian Mono",
+      "mono": "JetBrains Mono"
+    },
+    "appearance": {
+      "edge": 12,
+      "radius": 20,
+      "gap": 16,
+      "inner_light": false,
+      "mycelium": false
+    },
+    "cell": {
+      "opacity": 0.82,
+      "blur": true,
+      "blurStrength": 4
+    },
+    "organisms": [
+      {
+        "type": "clock",
+        "col": 0,
+        "row": 0,
+        "monitor": "primary",
+        "id": "clock-0-0",
+        "size": "compact"
+      },
+      {
+        "type": "vitals",
+        "col": 2,
+        "row": 0,
+        "monitor": "primary",
+        "id": "vitals-2-0",
+        "size": "compact"
+      },
+      {
+        "type": "plankton",
+        "col": 4,
+        "row": 0,
+        "monitor": "primary",
+        "id": "plankton-4-0",
+        "size": "compact"
+      },
+      {
+        "type": "calendar",
+        "col": 0,
+        "row": 1,
+        "monitor": "primary",
+        "id": "calendar-0-1",
+        "size": "compact"
+      },
+      {
+        "type": "note",
+        "col": 2,
+        "row": 1,
+        "monitor": "primary",
+        "id": "note-2-1",
+        "size": "compact"
+      },
+      {
+        "type": "rings",
+        "col": 4,
+        "row": 1,
+        "monitor": "primary",
+        "id": "rings-4-1",
+        "size": "compact"
+      }
+    ]
+  }
+}
