@@ -1,0 +1,29 @@
+{
+  "name": "Ночная улица",
+  "wallpaper": "street.jpg",
+  "bioma": {
+    "theme": {
+      "source": "matugen",
+      "matugen": {
+        "variant": "dark",
+        "scheme": "scheme-tonal-spot",
+        "source_color_index": 0
+      }
+    },
+    "fonts": {
+      "expressive": "Roboto Condensed",
+      "technical": "Martian Mono",
+      "mono": "JetBrains Mono"
+    },
+    "appearance": {
+      "edge": 12,
+      "radius": 15,
+      "gap": 16
+    },
+    "cell": {
+      "opacity": 0.78,
+      "blur": true,
+      "blurStrength": 4
+    }
+  }
+}

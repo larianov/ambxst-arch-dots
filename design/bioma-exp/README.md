@@ -1,4 +1,24 @@
-# Bioma: эксперименты 15–26
+# Bioma: пакет стилей (стили 1–26, раскладки, обои, шрифты)
+
+## Установка
+
+    paru -S bioma-shell genoma        # сама Bioma, если ещё не стоит
+    sh design/bioma-exp/install.sh    # стили, палитры, раскладки, bioma-style, обои, шрифты
+    # в ~/.config/niri/config.kdl:  include "bioma-styles.kdl"
+    # перезапустить Bioma, затем:
+    bioma-style 1
+
+Обоев и шрифтов в git нет: `install.sh` скачивает их из исходных репозиториев
+на закреплённых коммитах и проверяет sha256 (`wallpapers/sources.json`,
+`fonts/files.txt`), затем режет обои в 1920×1080 так же, как на стенде.
+Нужны curl и python-pillow. Отдельно: `python3 wallpapers/fetch-walls.py [папка]`,
+`sh fonts/fetch-fonts.sh [папка]`.
+
+`boards/*.jpg`, `exp_overview.jpg`, `layouts_board.jpg` — скриншоты стенда, не обои.
+
+---
+
+## Эксперименты 15–26
 
 12 стилей на новых обоях. Каждый задаёт обои, цвет (matugen или своя палитра), шрифты,
 скругление, зазор, стекло и свой набор виджетов (organisms). Отрисовано в настоящей Bioma

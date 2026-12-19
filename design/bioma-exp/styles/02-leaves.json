@@ -1,0 +1,29 @@
+{
+  "name": "Листва",
+  "wallpaper": "leaves.jpg",
+  "bioma": {
+    "theme": {
+      "source": "matugen",
+      "matugen": {
+        "variant": "dark",
+        "scheme": "scheme-tonal-spot",
+        "source_color_index": 1
+      }
+    },
+    "fonts": {
+      "expressive": "Nunito",
+      "technical": "Comfortaa",
+      "mono": "JetBrains Mono"
+    },
+    "appearance": {
+      "edge": 12,
+      "radius": 100,
+      "gap": 28
+    },
+    "cell": {
+      "opacity": 0.66,
+      "blur": true,
+      "blurStrength": 6
+    }
+  }
+}

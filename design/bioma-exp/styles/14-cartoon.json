@@ -1,0 +1,29 @@
+{
+  "name": "Мультяшный лес",
+  "wallpaper": "cartoon.jpg",
+  "bioma": {
+    "theme": {
+      "source": "matugen",
+      "matugen": {
+        "variant": "dark",
+        "scheme": "scheme-tonal-spot",
+        "source_color_index": 0
+      }
+    },
+    "fonts": {
+      "expressive": "Nunito",
+      "technical": "Unbounded",
+      "mono": "JetBrains Mono"
+    },
+    "appearance": {
+      "edge": 12,
+      "radius": 100,
+      "gap": 28
+    },
+    "cell": {
+      "opacity": 0.8,
+      "blur": true,
+      "blurStrength": 3
+    }
+  }
+}

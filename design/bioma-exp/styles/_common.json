@@ -1,0 +1,224 @@
+{
+  "$comment": "Общее для всех стилей: панель только сверху, дока нет, мастер первого запуска пропущен.",
+  "membranes": [
+    {
+      "monitor": "primary",
+      "edge": "top",
+      "reserve_space": true,
+      "auto_hide": false,
+      "scale": "normal",
+      "tissues": [
+        {
+          "percentage": 30,
+          "growth": "inward",
+          "orientation": "horizontal",
+          "cells": [
+            {
+              "type": "workspaces",
+              "enabled": true,
+              "visibility": {
+                "type": "always"
+              },
+              "min_width": {
+                "value": 96
+              },
+              "width": {
+                "max": 220
+              }
+            },
+            {
+              "type": "window_title",
+              "enabled": true,
+              "visibility": {
+                "type": "conditional",
+                "enter": 1,
+                "exit": 1,
+                "confirm": 0,
+                "dwell": 200
+              },
+              "min_width": {
+                "value": 0
+              },
+              "width": {
+                "elastic": true,
+                "max_percent": 28
+              }
+            }
+          ]
+        },
+        {
+          "percentage": 20,
+          "growth": "symmetric",
+          "orientation": "horizontal",
+          "cells": [
+            {
+              "type": "media",
+              "enabled": true,
+              "visibility": {
+                "type": "conditional",
+                "enter": 0.02,
+                "exit": 0.005,
+                "confirm": 200,
+                "dwell": 4000
+              },
+              "min_width": {
+                "value": 81
+              },
+              "width": {
+                "elastic": true,
+                "max_percent": 22
+              }
+            },
+            {
+              "type": "privacy",
+              "enabled": true,
+              "visibility": {
+                "type": "conditional"
+              }
+            },
+            {
+              "type": "timer",
+              "enabled": true,
+              "visibility": {
+                "type": "conditional"
+              }
+            },
+            {
+              "type": "download",
+              "enabled": true,
+              "visibility": {
+                "type": "conditional"
+              }
+            },
+            {
+              "type": "drives",
+              "enabled": true,
+              "visibility": {
+                "type": "conditional"
+              }
+            },
+            {
+              "type": "performance",
+              "enabled": true,
+              "visibility": {
+                "type": "conditional"
+              }
+            }
+          ]
+        },
+        {
+          "percentage": 30,
+          "growth": "inward",
+          "orientation": "horizontal",
+          "cells": [
+            {
+              "type": "vitals",
+              "enabled": true,
+              "visibility": {
+                "type": "always",
+                "shortcut": "Mod+V"
+              },
+              "min_width": {
+                "value": 90
+              },
+              "options": {
+                "gpu": true,
+                "process_sort": "ram"
+              }
+            },
+            {
+              "type": "utility",
+              "enabled": true,
+              "visibility": {
+                "type": "always",
+                "shortcut": "Mod+P"
+              },
+              "min_width": {
+                "value": 40
+              }
+            },
+            {
+              "type": "theme",
+              "enabled": true,
+              "visibility": {
+                "type": "always",
+                "shortcut": "Mod+T"
+              },
+              "min_width": {
+                "value": 120
+              }
+            },
+            {
+              "type": "connectivity",
+              "enabled": true,
+              "visibility": {
+                "type": "conditional",
+                "enter": 1,
+                "exit": 1,
+                "confirm": 0,
+                "dwell": 1000
+              },
+              "min_width": {
+                "value": 64
+              }
+            },
+            {
+              "type": "tray",
+              "enabled": true,
+              "visibility": {
+                "type": "conditional",
+                "enter": 1,
+                "exit": 1,
+                "confirm": 0,
+                "dwell": 1000
+              },
+              "min_width": {
+                "value": 40
+              }
+            },
+            {
+              "type": "audio",
+              "enabled": true,
+              "visibility": {
+                "type": "always",
+                "shortcut": "Mod+A"
+              },
+              "min_width": {
+                "value": 40
+              }
+            },
+            {
+              "type": "settings",
+              "enabled": true,
+              "visibility": {
+                "type": "always",
+                "shortcut": "Mod+Comma"
+              },
+              "min_width": {
+                "value": 40
+              }
+            },
+            {
+              "type": "system",
+              "enabled": true,
+              "visibility": {
+                "type": "always",
+                "shortcut": "Mod+Escape"
+              },
+              "min_width": {
+                "value": 40
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "setup": {
+    "done": true,
+    "pending": false
+  },
+  "lock": {
+    "idle_minutes": 10
+  }
+}

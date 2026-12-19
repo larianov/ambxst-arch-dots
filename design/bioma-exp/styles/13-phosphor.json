@@ -1,0 +1,25 @@
+{
+  "name": "Фосфор",
+  "wallpaper": "phosphor.jpg",
+  "bioma": {
+    "theme": {
+      "source": "manual",
+      "palette": "phosphor"
+    },
+    "fonts": {
+      "expressive": "JetBrains Mono",
+      "technical": "Martian Mono",
+      "mono": "JetBrains Mono"
+    },
+    "appearance": {
+      "edge": 12,
+      "radius": 0,
+      "gap": 12
+    },
+    "cell": {
+      "opacity": 0.92,
+      "blur": false,
+      "blurStrength": 1
+    }
+  }
+}

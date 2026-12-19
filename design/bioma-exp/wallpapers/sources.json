@@ -1,0 +1,198 @@
+[
+ {
+  "name": "lake",
+  "repo": "dharmx/walls",
+  "commit": "e8d8a42e4fbecb2cf9619995edbc7ce19610bbd8",
+  "path": "nature/a_lake_with_trees_and_clouds.png",
+  "sha256": "0e2a7267c79acff9c18d1f6ca0f7bbd65bfcbfc542d99390c5913938c0a166e9"
+ },
+ {
+  "name": "cartoon",
+  "repo": "kalk-ak/omarchy-green-garden-theme",
+  "commit": "28754fabd21863e61bf2bb07cc7027385f21d4f1",
+  "path": "backgrounds/3-bright-lush.jpg",
+  "sha256": "a801789726792b7bf1c0217a03270ec5a8eeb54ea6435a05d8bb9a5f25c9750d"
+ },
+ {
+  "name": "monstera",
+  "repo": "dharmx/walls",
+  "commit": "e8d8a42e4fbecb2cf9619995edbc7ce19610bbd8",
+  "path": "nature/a_group_of_dark_leaves.jpg",
+  "sha256": "39b51e84bad644404fb3bc03cecec8c0e290be27fe414552424be5b2b311a32e"
+ },
+ {
+  "name": "bamboo",
+  "repo": "dharmx/walls",
+  "commit": "e8d8a42e4fbecb2cf9619995edbc7ce19610bbd8",
+  "path": "nature/a_group_of_bamboo_trees_01.jpg",
+  "sha256": "ed0bcf7d01d575b36c2413c5cc8f83c599b040ecfcbbe54054d63223f0959123"
+ },
+ {
+  "name": "ink",
+  "repo": "dhh/omarchy-jade-horse-theme",
+  "commit": "182b8993ea54322e07256c2bb8a6eb0f950025e9",
+  "path": "backgrounds/01-mountain-horses.webp",
+  "sha256": "4a5818847934c452b41323c7c4514eb1a46e563a7614f001c87cbef3ed73cfc2"
+ },
+ {
+  "name": "dragon",
+  "repo": "HANCORE-linux/omarchy-shadesofjade-theme",
+  "commit": "b1b12ce9e98182fc115818a42b3727f13c883dc1",
+  "path": "backgrounds/BG3.jpg",
+  "sha256": "3fb6fcd72b0cf6e1d4bfe42542ac4b73181ee12c9b2c0f35656239833bb69177"
+ },
+ {
+  "name": "phosphor",
+  "repo": "OldJobobo/omarchy-phosphor-os-theme",
+  "commit": "2d3865fd0fcc189be76861b69dfbc0891943e293",
+  "path": "backgrounds/2-neon-staticfall.jpg",
+  "sha256": "72655aaff77b67ee80673cccae8796efad8a88a92167b0fa8e6ac94100cfc8e8"
+ },
+ {
+  "name": "swamp",
+  "repo": "dharmx/walls",
+  "commit": "e8d8a42e4fbecb2cf9619995edbc7ce19610bbd8",
+  "path": "nature/a_log_in_a_body_of_water_surrounded_by_trees.jpg",
+  "sha256": "f2390ad78cc247191583181f1045950d0b6d1d1ba0747b73fec93269029f94c5"
+ },
+ {
+  "name": "leaves",
+  "repo": "dharmx/walls",
+  "commit": "e8d8a42e4fbecb2cf9619995edbc7ce19610bbd8",
+  "path": "nature/a_close_up_of_leaves_01.jpg",
+  "sha256": "0f53b616be24e4b6819d9642e5328c3de89b923f096adda2d2b3e873d78d37f8"
+ },
+ {
+  "name": "street",
+  "repo": "BVisagie/omarchy-matrix-theme",
+  "commit": "59e757b168b49e2a0000065da654895050d0f8fc",
+  "path": "backgrounds/3-green-street.jpg",
+  "sha256": "09ecfb136d06d78df977ff14ba9b5ed998a975897c025a571222316d27c72fdf"
+ },
+ {
+  "name": "path",
+  "repo": "atraxsrc/cool-wallpapers",
+  "commit": "d054d6067f4a45827933a0dd8678f289a5f10ac2",
+  "path": "everforest/forest-stairs-2560x1440.jpg",
+  "sha256": "9f254a9d3241e747b504ec63efac9ddf67e3f7ec94f1bef90bc8bec4dacaf944"
+ },
+ {
+  "name": "lofi",
+  "repo": "krishna4a6av/Wallpapers",
+  "commit": "aa01193c864a1c175d3c44d1c0f4c4f62f3c61de",
+  "path": "Everforest/summer-afternoon.png",
+  "sha256": "f004a119912e7fa068828174bd9dbeb3abc000e4c9b1713db1d08825ea4d362e"
+ },
+ {
+  "name": "cells",
+  "repo": "AkusenArcade/Bioma",
+  "commit": "e479c4e95c4fcfdc624beadf3f933d1ebac5b717",
+  "path": "assets/wallpapers/bioma-tissue.jpg",
+  "sha256": "1c073ff5252ca85fd29e0fa7895cae0f6f8cdc4885d59998fc2e8b72a5dc1d15"
+ },
+ {
+  "name": "bioma",
+  "repo": "AkusenArcade/Bioma",
+  "commit": "e479c4e95c4fcfdc624beadf3f933d1ebac5b717",
+  "path": "assets/wallpapers/bioma-forest.jpg",
+  "sha256": "ef9408104150ca76ddf696b2c1d336209e15b7ae8c0d0f9ab1908ea35d5a0d44"
+ },
+ {
+  "name": "mistwood",
+  "repo": "atraxsrc/cool-wallpapers",
+  "commit": "d054d6067f4a45827933a0dd8678f289a5f10ac2",
+  "path": "everforest/mist-forest-2-4928x3264.png",
+  "sha256": "38448e1ae0eaab5048f844aacf3315bb9f3141a7f0c53f74e604af0a33027d2d"
+ },
+ {
+  "name": "hills",
+  "repo": "itsmoorgrove/omarchy-petrichor-theme",
+  "commit": "b0f59a31420cf91a69d00ea0a58b1ff820e699b0",
+  "path": "backgrounds/1-first-light.jpg",
+  "sha256": "8685ca2b07b391665777c2cfe2615da73aa387ff664cb9f8128b4674538ecd7a"
+ },
+ {
+  "name": "moonsea",
+  "repo": "HANCORE-linux/omarchy-shadesofjade-theme",
+  "commit": "b1b12ce9e98182fc115818a42b3727f13c883dc1",
+  "path": "backgrounds/BG2.jpg",
+  "sha256": "fd88f97d0e12c77c6e1162dbaf5d25d523b28b16b824d21661b2a797f30c6308"
+ },
+ {
+  "name": "fern",
+  "repo": "dharmx/walls",
+  "commit": "e8d8a42e4fbecb2cf9619995edbc7ce19610bbd8",
+  "path": "nature/a_close_up_of_a_fern.jpg",
+  "sha256": "ed9d6972276992f74fa99612e726b35699d5bc166408641e3bf6e9fa58175ffe"
+ },
+ {
+  "name": "moss",
+  "repo": "dharmx/walls",
+  "commit": "e8d8a42e4fbecb2cf9619995edbc7ce19610bbd8",
+  "path": "nature/a_close_up_of_moss_on_a_branch.jpg",
+  "sha256": "593b485a438621261de460266651a3efbcee9b3c72dad7d23b4913a40b315378"
+ },
+ {
+  "name": "greenmist",
+  "repo": "dharmx/walls",
+  "commit": "e8d8a42e4fbecb2cf9619995edbc7ce19610bbd8",
+  "path": "nature/a_foggy_landscape_with_trees_and_grass.jpg",
+  "sha256": "b725e0eb537de0ac464e6718e67c99d9b13b0320d9b2761de6330ee7f8f68e0a"
+ },
+ {
+  "name": "bamboo2",
+  "repo": "dharmx/walls",
+  "commit": "e8d8a42e4fbecb2cf9619995edbc7ce19610bbd8",
+  "path": "nature/a_group_of_bamboo_trees_01.jpg",
+  "sha256": "ed0bcf7d01d575b36c2413c5cc8f83c599b040ecfcbbe54054d63223f0959123"
+ },
+ {
+  "name": "mirror",
+  "repo": "dharmx/walls",
+  "commit": "e8d8a42e4fbecb2cf9619995edbc7ce19610bbd8",
+  "path": "nature/a_lake_with_trees_and_clouds.png",
+  "sha256": "0e2a7267c79acff9c18d1f6ca0f7bbd65bfcbfc542d99390c5913938c0a166e9"
+ },
+ {
+  "name": "stairs",
+  "repo": "dharmx/walls",
+  "commit": "e8d8a42e4fbecb2cf9619995edbc7ce19610bbd8",
+  "path": "nature/a_stone_stairs_in_a_forest.jpg",
+  "sha256": "0f6ad319237ce09555b76bc0b0bb1c056df833d84c9f7556341fc1b91a3d3a94"
+ },
+ {
+  "name": "valley",
+  "repo": "dharmx/walls",
+  "commit": "e8d8a42e4fbecb2cf9619995edbc7ce19610bbd8",
+  "path": "fogsmoke/a_foggy_forest_with_trees.jpg",
+  "sha256": "b3167fc22cad357ee60250f607d5d2a91632cf6ef2fc43b7734418eeb9609710"
+ },
+ {
+  "name": "glow",
+  "repo": "dharmx/walls",
+  "commit": "e8d8a42e4fbecb2cf9619995edbc7ce19610bbd8",
+  "path": "fogsmoke/a_foggy_mountain_with_trees_01.jpg",
+  "sha256": "6ae8d3a73dcd70310aeabf3f5fa6568280152d3ea7d0cf8c461b2f6287569bd9"
+ },
+ {
+  "name": "lotus",
+  "repo": "dharmx/walls",
+  "commit": "e8d8a42e4fbecb2cf9619995edbc7ce19610bbd8",
+  "path": "nature/a_pond_with_lily_pads_and_a_wooden_fence.png",
+  "sha256": "6c5508b97fc7af730886cbb67073ec781d2290f20a66c760c4de5597d869a700"
+ },
+ {
+  "name": "logs",
+  "repo": "dharmx/walls",
+  "commit": "e8d8a42e4fbecb2cf9619995edbc7ce19610bbd8",
+  "path": "aerial/a_pile_of_cut_logs.jpg",
+  "sha256": "7d1c6b270815b01d98caa1f302722b0dcfd3d8355130ac94d07734f6df678472"
+ },
+ {
+  "name": "lamps",
+  "repo": "atraxsrc/cool-wallpapers",
+  "commit": "d054d6067f4a45827933a0dd8678f289a5f10ac2",
+  "path": "everforest/streetlights-2-2560x1440.png",
+  "sha256": "dcd4b8839884a7543b7224bf66f43e5e69e23a6f0a47d441454a8512d8b3150e"
+ }
+]

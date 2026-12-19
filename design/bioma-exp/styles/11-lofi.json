@@ -1,0 +1,29 @@
+{
+  "name": "Лоу-фай",
+  "wallpaper": "lofi.jpg",
+  "bioma": {
+    "theme": {
+      "source": "matugen",
+      "matugen": {
+        "variant": "dark",
+        "scheme": "scheme-tonal-spot",
+        "source_color_index": 0
+      }
+    },
+    "fonts": {
+      "expressive": "Nunito",
+      "technical": "Comfortaa",
+      "mono": "JetBrains Mono"
+    },
+    "appearance": {
+      "edge": 12,
+      "radius": 100,
+      "gap": 32
+    },
+    "cell": {
+      "opacity": 0.66,
+      "blur": true,
+      "blurStrength": 6
+    }
+  }
+}

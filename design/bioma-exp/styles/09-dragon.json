@@ -1,0 +1,29 @@
+{
+  "name": "Нефритовый дракон",
+  "wallpaper": "dragon.jpg",
+  "bioma": {
+    "theme": {
+      "source": "matugen",
+      "matugen": {
+        "variant": "dark",
+        "scheme": "scheme-tonal-spot",
+        "source_color_index": 2
+      }
+    },
+    "fonts": {
+      "expressive": "Onest",
+      "technical": "Tektur",
+      "mono": "JetBrains Mono"
+    },
+    "appearance": {
+      "edge": 12,
+      "radius": 40,
+      "gap": 20
+    },
+    "cell": {
+      "opacity": 0.68,
+      "blur": true,
+      "blurStrength": 6
+    }
+  }
+}

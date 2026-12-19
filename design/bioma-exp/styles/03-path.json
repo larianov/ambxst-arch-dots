@@ -1,0 +1,25 @@
+{
+  "name": "Лесная тропа",
+  "wallpaper": "path.jpg",
+  "bioma": {
+    "theme": {
+      "source": "manual",
+      "palette": "everforest"
+    },
+    "fonts": {
+      "expressive": "Literata",
+      "technical": "Exo 2",
+      "mono": "JetBrains Mono"
+    },
+    "appearance": {
+      "edge": 12,
+      "radius": 55,
+      "gap": 20
+    },
+    "cell": {
+      "opacity": 0.8,
+      "blur": true,
+      "blurStrength": 4
+    }
+  }
+}
